@@ -4,12 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Granite Gym | Home</title>
-  <!-- Google Fonts: Montserrat for headings, Open Sans for body text -->
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&amp;family=Open+Sans:wght@400;600&amp;display=swap">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <!-- Header: logo and main navigation (same on every page) -->
   <header class="site-header">
     <a class="logo" href="index.html">Granite Gym</a>
     <nav>
@@ -23,53 +21,43 @@
   </header>
 
   <main>
-    <!-- Hero: the first thing people see -->
-    <section class="hero">
-      <div class="container intro-grid">
-        <div>
-          <h1>Strength training for everyone</h1>
-          <p>Squat racks, coached classes, and student pricing. Your first class is free.</p>
-          <div class="button-row">
-            <a class="btn btn-primary" href="membership.html">See membership</a>
-            <a class="btn btn-secondary" href="classes.html">View classes</a>
-          </div>
+    <section class="hero intro-grid">
+      <div>
+        <h1>Strength training for everyone</h1>
+        <p>Squat racks, coached classes, and student pricing. Your first class is free.</p>
+        <div class="button-row">
+          <a class="btn" href="membership.html">See membership</a>
+          <a class="btn btn-secondary" href="classes.html">View classes</a>
         </div>
-        <img src="img/barbell.svg" alt="Illustration of a loaded barbell">
+      </div>
+      <img src="img/barbell.svg" alt="Illustration of a loaded barbell">
+    </section>
+
+    <section>
+      <h2>Why train here</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Real equipment</h3>
+          <p>Eight squat racks, deadlift platforms, and dumbbells up to 150 lb.</p>
+        </article>
+        <article class="card">
+          <h3>Coached classes</h3>
+          <p>Small groups led by certified coaches who check your form.</p>
+        </article>
+        <article class="card">
+          <h3>Student pricing</h3>
+          <p>Train for $25 a month with a valid student ID.</p>
+        </article>
       </div>
     </section>
 
-    <!-- Three reasons to join -->
-    <section class="section">
-      <div class="container">
-        <h2>Why train here</h2>
-        <div class="card-grid">
-          <article class="card">
-            <h3>Real equipment</h3>
-            <p>Eight squat racks, deadlift platforms, and dumbbells up to 150 lb.</p>
-          </article>
-          <article class="card">
-            <h3>Coached classes</h3>
-            <p>Small groups led by certified coaches who check your form.</p>
-          </article>
-          <article class="card">
-            <h3>Student pricing</h3>
-            <p>Train for $25 a month with a valid student ID.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Call to action -->
     <section class="cta">
-      <div class="container">
-        <h2>Try a class for free</h2>
-        <p>Pick a time that works for you and a coach will meet you there.</p>
-        <a class="btn btn-primary" href="join.html">Book a free class</a>
-      </div>
+      <h2>Try a class for free</h2>
+      <p>Pick a time that works for you and a coach will meet you there.</p>
+      <a class="btn" href="join.html">Book a free class</a>
     </section>
   </main>
 
-  <!-- Footer (same on every page) -->
   <footer class="site-footer">
     <p>Granite Gym</p>
     <p>Open 5am to 11pm, 7 days a week</p>
